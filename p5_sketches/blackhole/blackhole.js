@@ -44,8 +44,8 @@ let circ_scale_x2 = 1
 let circ_scale_y2 = 1
 let grabbed2 = 0
 let circ_r2 = 30
-let shape_x2 = 0
-let shape_y2 = 0
+let shape_x2 = 270
+let shape_y2 = -270
 let cnv_x = 0
 let cnv_y = 0
 function setup() {
@@ -150,14 +150,12 @@ function draw() {
     //scale(color_scale)
     circle(0, -10, i)
   }
-/*
   push()
   fill(100, 0, 100);
   textSize(50);
   textAlign(CENTER, TOP);
-  text("Blackhole Simulator", 0,-350);
+  text("Blakchole Simulator", 0,-300);
   pop()
-*/
   push()
   noStroke()
   fill(215, 50, 30)
@@ -230,15 +228,15 @@ function draw() {
   push()
   strokeWeight(5)
   noStroke()
-  fill(30, 70, 30)
+  fill(60, 50, 20)
   draw_outest_curve()
   pop()
   
 
   // Draw gradient colors for outer rings
   push()
-  let c1_outest = color(30, 60, 30);
-  let c2_outest = color(30, 40, 70);
+  let c1_outest = color(53, 50, 20);
+  let c2_outest = color(53, 40, 80);
   noStroke()
   for (let i = 0; i < color_num; i += 1) {
     let inter = map(i, 0, color_num, 0, 1);
@@ -251,7 +249,7 @@ function draw() {
   pop()
   
   push()
-  fill(230, 20, 100)
+  fill(56, 30, 80)
   noStroke()
   draw_outer_curve()
 
@@ -260,8 +258,8 @@ function draw() {
   
   
   push()
-  let c1_out = color(230, 20, 100);
-  let c2_out = color(230, 10, 100);
+  let c1_out = color(56, 30, 80);
+  let c2_out = color(56, 10, 100);
   noStroke()
   for (let i = 0; i < color_num; i += 1) {
     let inter = map(i, 0, color_num, 0, 1);
@@ -275,7 +273,7 @@ function draw() {
   
   // Animate the ring outline
   push()
-  stroke(226, 30, 60)
+  stroke(56, 30, 60)
   noFill()
   
   drawingContext.save();
@@ -354,8 +352,8 @@ function draw() {
 */
 
   push()
-  let c1_rect = color(30, 40, 70);
-  let c2_rect = color(30, 60, 10);
+  let c1_rect = color(55, 40, 70);
+  let c2_rect = color(55, 60, 10);
   noFill()
   for (let i = 30; i < 80; i += 1) {
     let inter = map(i, 30, 80, 0, 1);
@@ -369,7 +367,7 @@ function draw() {
     let inter = map(i, 80, 120, 0, 1);
     let expand = map(i, 30, 80, 0, 50)
     let c = lerpColor(c1_rect, c2_rect, inter);
-    stroke(30, 60, 10);
+    stroke(55, 60, 10);
     strokeWeight(5)
     arc(0, i, 600, 50, 0, 180)
   }
@@ -377,7 +375,7 @@ function draw() {
   
   push()
   noFill()
-  stroke(30, 40, 70)
+  stroke(55, 40, 70)
   strokeWeight(5)
   arc(0, 30,  560, 40, 0, 180)
   pop()

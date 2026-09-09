@@ -2,7 +2,9 @@
  * Title: Homework 7 Super Simple Clock
  * Author: Rebecca Sheng
  * Date:  SP 2026
- * Simple Description: This code displays a clock. The hour, minute and second can be read from the red segments of the shape. There are two modes for system time and custom time. Light rays from the shape will change based on the hour. The clock shape will change based on window size.
+ * Simple Description: This code displays a clock. The hour, minute and second can be read from the red segments of the shape. 
+ * There are two modes for system time and custom time. Light rays from the shape will change based on the hour. 
+ * The clock shape will change based on window size.
  * Instructions: Run the code to select one of two modes, system time or custom time. In system time, the time is displayed based on current system time. On custom mode, user can enter the hour they would like to see. The minute and seconds will be displayed as system time. In both modes, press the center button to return to title page and select mode again.
  */
 
@@ -110,6 +112,17 @@ function preload() {
   flower9 = flower0
   flower10 = flower0
   flower11 = flower0
+  // flower1 = loadImage("./flowers/flower1.png");
+  // flower2 = loadImage("./flowers/flower2.png");
+  // flower3 = loadImage("./flowers/flower3.png");
+  // flower4 = loadImage("./flowers/flower4.png");
+  // flower5 = loadImage("./flowers/flower5.png");
+  // flower6 = loadImage("./flowers/flower6.png");
+  // flower7 = loadImage("./flowers/flower7.png");
+  // flower8 = loadImage("./flowers/flower8.png");
+  // flower9 = loadImage("./flowers/flower9.png");
+  // flower10 = loadImage("/flowers/flower10.png");
+  // flower11 = loadImage("/flowers/flower11.png");
 }
 
 function setup() {
@@ -171,7 +184,7 @@ function draw() {
     textSize(l / 10);
     textAlign(CENTER);
     fill(255, 0, 100, fade);
-    text("The Clock", -50, -50);
+    text("The Clock", 140, -50);
     if (fade < 0) fadeAmount = 0.015;
 
     if (fade > 1) fadeAmount = -0.015;
@@ -269,7 +282,7 @@ function draw_circle() {
   noStroke();
   //center circle
   fill(circle_window_color);
-  texture(glass_img);
+  //texture(glass_img);
   circle(0, 0, l / 25);
   pop();
 }
@@ -333,9 +346,9 @@ function custom_hour() {
 function draw_windows() {
   let outer_deco_color = color(190, 40, 100);
   let outer_line_color = color(57, 52, 70);
-  let inner_window_color = color(48, 15, 100);
-  let inner_curve_window_color = color(220, 50, 100);
-  let outer_window_color = color(220, 36, 100);
+  let inner_window_color = color(48, 70, 100);
+  let inner_curve_window_color = color(20, 80, 80);
+  let outer_window_color = color(220, 100, 100);
   let insert_window_color = color(200, 70, 100);
   push();
   noFill();
@@ -346,9 +359,9 @@ function draw_windows() {
   push();
   //inner rectangular window
   noStroke();
-  //fill(inner_window_color);
-  texture(yellow_glass);
-  textureMode(NORMAL);
+  fill(inner_window_color);
+  //texture(yellow_glass);
+  //textureMode(NORMAL);
   for (i = 0; i < window_num; i++) {
     draw_inner_window();
     rotate(360 / 12);
@@ -369,8 +382,8 @@ function draw_windows() {
   //outer rectangular windows
   noStroke();
   fill(outer_window_color);
-  textureMode(NORMAL);
-  texture(purple_glass);
+  //textureMode(NORMAL);
+  //texture(purple_glass);
   for (i = 0; i < window_num; i++) {
     rotate(360 / window_num);
     draw_outer_window();
@@ -408,7 +421,7 @@ function draw_circular_windows() {
   let circle_window_color = color(180, 16, 100);
   push();
   //center circle
-  texture(glass_img);
+  //texture(glass_img);
   circle(0, 0, l / 25);
   pop();
 
@@ -416,7 +429,7 @@ function draw_circular_windows() {
   stroke(100, 100, 0);
   strokeWeight(8);
   fill(circle_window_color);
-  texture(glass_img);
+  //texture(glass_img);
   for (i = 0; i < window_num; i++) {
     rotate(360 / window_num);
 
@@ -427,7 +440,7 @@ function draw_circular_windows() {
   push();
 
   fill(circle_window_color);
-  texture(glass_img);
+  //texture(glass_img);
   //Inner circular windows
   for (i = 0; i < window_num; i++) {
     strokeWeight(8);
@@ -652,8 +665,8 @@ function draw_outer_deco(deco_angle) {
   pop();
 }
 function draw_insert_window() {
-  textureMode(NORMAL);
-  texture(deep_blue_glass);
+  //textureMode(NORMAL);
+  //texture(deep_blue_glass);
   push();
   rotate(15);
   beginShape();
@@ -737,8 +750,8 @@ function draw_inner_curve_window() {
   endShape();
 }
 function draw_inner_window() {
-  textureMode(NORMAL);
-  texture(yellow_glass);
+  //textureMode(NORMAL);
+  //texture(yellow_glass);
   beginShape();
   vertex(-l / 100, -h / 150, 0, 0);
   vertex(-l / 40, -h / 6.6, 0, 1);
