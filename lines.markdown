@@ -16,13 +16,13 @@ permalink: /lines/
 
 <p style="font-size:20px; font-family: 'https://fonts.gstatic.com/s/sourceserif4/v8/vEFy2\_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhxXD-wGvjU.ttf'">
 
-Click to generate or save images.
+Click the button below to view the generated images.
 
 <br> 
 
 </p>
 
-<iframe src="{{ site.url }}{{ site.baseurl }}/p5_sketches/lines/index.html" style="border:none;" frameborder="0" scrolling="no"></iframe>
+<iframe src="{{ site.url }}{{ site.baseurl }}/p5_sketches/lines_link/index.html" style="border:none;" frameborder="0" scrolling="no"></iframe>
 
 
 
