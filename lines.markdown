@@ -8,11 +8,11 @@ permalink: /lines/
 
 ---
 
-&#x20;<head>
+<head>
 
-&#x20;   <title>The Stairs</title>
+<title>The Stairs</title>
 
-&#x20; </head>
+</head>
 
 <p style="font-size:20px; font-family: 'https://fonts.gstatic.com/s/sourceserif4/v8/vEFy2\_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhxXD-wGvjU.ttf'">
 
