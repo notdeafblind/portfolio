@@ -61,7 +61,7 @@ function setup() {
   picked_coords = shuffled_coords.slice(0, coord_num);
 
   sorted_coords_x = picked_coords.toSorted((a, b) => a[0] - b[0]); // Sort by x coord
-  print(sorted_coords_x[0]);
+  //print(sorted_coords_x[0]);
   sorted_coords_y = picked_coords.toSorted((a, b) => a[1] - b[1]); // Sort by x coord
   random_coords.push(sorted_coords_x[0]);
   random_coords.push(sorted_coords_y[0]);
