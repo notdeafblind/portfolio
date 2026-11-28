@@ -36,7 +36,7 @@ let noise_start = [];
 let save_count = 1;
 
 function preload() {
-  source = loadImage("pattern2.png");
+  source = loadImage("pattern2.jpg");
 }
 
 function setup() {
