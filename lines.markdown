@@ -1,4 +1,4 @@
-\---
+---
 
 layout: page
 
@@ -6,7 +6,7 @@ title: The stairs
 
 permalink: /lines/
 
-\---
+---
 
 &#x20;<head>
 
