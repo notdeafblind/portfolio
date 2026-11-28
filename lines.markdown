@@ -22,7 +22,7 @@ Click to generate or save images.
 
 </p>
 
-<iframe src="{{ site.url }}{{ site.baseurl }}/p5\_sketches/lines/index.html" width="600" height="600" style="border:none;" frameborder="0" scrolling="no"></iframe>
+<iframe src="{{ site.url }}{{ site.baseurl }}/p5_sketches/lines/index.html" width="600" height="600" style="border:none;" frameborder="0" scrolling="no"></iframe>
 
 
 
