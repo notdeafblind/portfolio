@@ -4,7 +4,7 @@ layout: page
 
 title: The stairs
 
-permalink: /lines/
+permalink: /lines_link/
 
 ---
 
