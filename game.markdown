@@ -22,5 +22,5 @@ Follow the instructions to play the game.
 
 </p>
 
-<iframe src="{{ site.url }}{{ site.baseurl }}/p5_sketches/game/index.html" style="border:none;" frameborder="0" scrolling="no"></iframe>
+<iframe src="{{ site.url }}{{ site.baseurl }}/p5_sketches/game/index.html" style="border:none;" width="400" height="400" frameborder="0" scrolling="no"></iframe>
 
